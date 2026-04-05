@@ -1,0 +1,36 @@
+2026-03-28 02:55:54,158 [INFO] ============================================================
+2026-03-28 02:55:54,161 [INFO] STEP 2 (IMPROVED) -- TF-IDF Weighted GloVe 300d + TF-IDF concat
+2026-03-28 02:55:54,164 [INFO] ============================================================
+2026-03-28 02:55:54,264 [INFO] Train: 37,870  |  Test: 9,468
+2026-03-28 02:55:54,267 [INFO] Loading GloVe 300d vectors from: glove.6B.300d.txt
+2026-03-28 02:56:00,372 [INFO]   ... 100,000 vectors loaded
+2026-03-28 02:56:05,790 [INFO]   ... 200,000 vectors loaded
+2026-03-28 02:56:11,179 [INFO]   ... 300,000 vectors loaded
+2026-03-28 02:56:16,480 [INFO]   ... 400,000 vectors loaded
+2026-03-28 02:56:16,482 [INFO]   Total: 400,000 vectors (dim=300)
+2026-03-28 02:56:16,483 [INFO] Building TF-IDF weighted GloVe features ...
+2026-03-28 02:56:31,227 [INFO]   GloVe shape  -> train=(37870, 300) test=(9468, 300)
+2026-03-28 02:56:31,228 [INFO] Building standalone TF-IDF features ...
+2026-03-28 02:56:35,373 [INFO]   TF-IDF shape -> train=(37870, 80000) test=(9468, 80000)
+2026-03-28 02:56:36,044 [INFO]   Combined     -> train=(37870, 80300) test=(9468, 80300)
+2026-03-28 02:56:40,436 [INFO] 
+==================================================
+2026-03-28 02:56:40,439 [INFO] Tuning RF (n_iter=30, cv=5) ...
+2026-03-28 06:49:39,826 [INFO] ============================================================
+2026-03-28 06:49:39,828 [INFO] STEP 2 (IMPROVED) -- TF-IDF Weighted GloVe 300d + TF-IDF concat
+2026-03-28 06:49:39,829 [INFO] ============================================================
+2026-03-28 06:49:39,950 [INFO] Train: 37,870  |  Test: 9,468
+2026-03-28 06:49:39,952 [INFO] Loading GloVe 300d vectors from: glove.6B.300d.txt
+2026-03-28 06:49:45,908 [INFO]   ... 100,000 vectors loaded
+2026-03-28 06:49:51,296 [INFO]   ... 200,000 vectors loaded
+2026-03-28 06:49:56,497 [INFO]   ... 300,000 vectors loaded
+2026-03-28 06:50:01,570 [INFO]   ... 400,000 vectors loaded
+2026-03-28 06:50:01,571 [INFO]   Total: 400,000 vectors (dim=300)
+2026-03-28 06:50:01,572 [INFO] Building TF-IDF weighted GloVe features ...
+2026-03-28 06:50:16,854 [INFO]   GloVe shape  -> train=(37870, 300) test=(9468, 300)
+2026-03-28 06:50:16,855 [INFO] Building standalone TF-IDF features ...
+2026-03-28 06:50:20,555 [INFO]   TF-IDF shape -> train=(37870, 80000) test=(9468, 80000)
+2026-03-28 06:50:21,083 [INFO]   Combined     -> train=(37870, 80300) test=(9468, 80300)
+2026-03-28 06:50:24,639 [INFO] 
+==================================================
+2026-03-28 06:50:24,640 [INFO] Tuning RF (n_iter=30, cv=5) ...

@@ -1,0 +1,64 @@
+2026-03-28 02:41:22,003 [INFO] ============================================================
+2026-03-28 02:41:22,004 [INFO] STEP 2 — GloVe + ML Baselines
+2026-03-28 02:41:22,005 [INFO] ============================================================
+2026-03-28 02:41:22,006 [INFO] Loading train/test splits …
+2026-03-28 02:41:22,116 [INFO]   Train: 37,870  |  Test: 9,468
+2026-03-28 02:41:22,118 [INFO] Loading GloVe vectors from: glove.6B.100d.txt
+2026-03-28 02:41:31,507 [INFO]   Loaded 400,000 vectors (dim=100)
+2026-03-28 02:41:31,509 [INFO] Building GloVe feature matrices …
+2026-03-28 02:41:31,509 [INFO]   Building feature matrix for 37,870 samples …
+2026-03-28 02:41:32,358 [INFO]   Feature matrix shape: (37870, 100)
+2026-03-28 02:41:32,359 [INFO]   Building feature matrix for 9,468 samples …
+2026-03-28 02:41:32,701 [INFO]   Feature matrix shape: (9468, 100)
+2026-03-28 02:41:32,714 [INFO]   Feature matrices cached to results/
+2026-03-28 02:41:32,717 [INFO] 
+Running ML classifiers with GloVe features …
+2026-03-28 02:41:32,719 [INFO] 
+[RF]
+2026-03-28 02:41:32,719 [INFO]   Training RF …
+2026-03-28 02:41:56,936 [INFO]     Done in 24.2s
+2026-03-28 02:41:57,100 [INFO]     Acc=74.35%  Prec=74.48%  Rec=74.35%  F1=74.24%
+2026-03-28 02:41:57,557 [INFO] 
+[KNN]
+2026-03-28 02:41:57,558 [INFO]   Training KNN …
+2026-03-28 02:41:57,567 [INFO]     Done in 0.0s
+2026-03-28 02:42:00,697 [INFO]     Acc=68.69%  Prec=66.25%  Rec=68.69%  F1=65.02%
+2026-03-28 02:42:00,746 [INFO] 
+[NB]
+2026-03-28 02:42:00,748 [INFO]   Training NB …
+2026-03-28 02:42:00,825 [INFO]     Done in 0.1s
+2026-03-28 02:42:00,905 [INFO]     Acc=65.71%  Prec=64.72%  Rec=65.71%  F1=64.60%
+2026-03-28 02:42:00,934 [INFO] 
+[SVM]
+2026-03-28 02:42:00,935 [INFO]   Training SVM …
+2026-03-28 02:42:06,801 [INFO]     Done in 5.9s
+2026-03-28 02:42:06,820 [INFO]     Acc=73.17%  Prec=71.68%  Rec=73.17%  F1=72.08%
+2026-03-28 02:42:06,844 [INFO] 
+============================================================
+2026-03-28 02:42:06,846 [INFO] RESULTS SUMMARY — GloVe features
+2026-03-28 02:42:06,852 [INFO] 
+Classifier  Accuracy  Precision  Recall  F1 score  Train time (s)
+        RF     74.35      74.48   74.35     74.24            24.2
+       KNN     68.69      66.25   68.69     65.02             0.0
+        NB     65.71      64.72   65.71     64.60             0.1
+       SVM     73.17      71.68   73.17     72.08             5.9
+2026-03-28 02:42:06,854 [INFO] ============================================================
+2026-03-28 02:42:06,863 [INFO] Step 2 complete.
+2026-03-28 02:55:54,158 [INFO] ============================================================
+2026-03-28 02:55:54,161 [INFO] STEP 2 (IMPROVED) -- TF-IDF Weighted GloVe 300d + TF-IDF concat
+2026-03-28 02:55:54,164 [INFO] ============================================================
+2026-03-28 02:55:54,264 [INFO] Train: 37,870  |  Test: 9,468
+2026-03-28 02:55:54,267 [INFO] Loading GloVe 300d vectors from: glove.6B.300d.txt
+2026-03-28 02:56:00,372 [INFO]   ... 100,000 vectors loaded
+2026-03-28 02:56:05,790 [INFO]   ... 200,000 vectors loaded
+2026-03-28 02:56:11,179 [INFO]   ... 300,000 vectors loaded
+2026-03-28 02:56:16,480 [INFO]   ... 400,000 vectors loaded
+2026-03-28 02:56:16,482 [INFO]   Total: 400,000 vectors (dim=300)
+2026-03-28 02:56:16,483 [INFO] Building TF-IDF weighted GloVe features ...
+2026-03-28 02:56:31,227 [INFO]   GloVe shape  -> train=(37870, 300) test=(9468, 300)
+2026-03-28 02:56:31,228 [INFO] Building standalone TF-IDF features ...
+2026-03-28 02:56:35,373 [INFO]   TF-IDF shape -> train=(37870, 80000) test=(9468, 80000)
+2026-03-28 02:56:36,044 [INFO]   Combined     -> train=(37870, 80300) test=(9468, 80300)
+2026-03-28 02:56:40,436 [INFO] 
+==================================================
+2026-03-28 02:56:40,439 [INFO] Tuning RF (n_iter=30, cv=5) ...

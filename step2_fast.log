@@ -1,0 +1,118 @@
+2026-03-28 13:26:03,848 [INFO] ============================================================
+2026-03-28 13:26:03,852 [INFO] STEP 2 (FAST + IMPROVED)
+2026-03-28 13:26:03,852 [INFO] ============================================================
+2026-03-28 13:26:04,181 [INFO] Train: 37,870  Test: 9,468
+2026-03-28 13:26:04,184 [INFO] Loading GloVe 300d from: glove.6B.300d.txt
+2026-03-28 13:26:27,549 [INFO]   ... 100,000 vectors loaded
+2026-03-28 13:26:50,413 [INFO]   ... 200,000 vectors loaded
+2026-03-28 13:27:12,965 [INFO]   ... 300,000 vectors loaded
+2026-03-28 13:27:35,777 [INFO]   ... 400,000 vectors loaded
+2026-03-28 13:27:35,804 [INFO]   Total: 400,000 vectors
+2026-03-28 13:27:35,805 [INFO] Building TF-IDF weighted GloVe (dense) features ...
+2026-03-28 13:28:31,525 [INFO]   Dense GloVe -> train=(37870, 300)  test=(9468, 300)
+2026-03-28 13:28:32,090 [INFO] Building TF-IDF sparse features ...
+2026-03-28 13:28:51,204 [INFO]   TF-IDF sparse -> train=(37870, 82399)  test=(9468, 82399)
+2026-03-28 13:28:52,772 [INFO] 
+--- RF | n_iter=12 cv=3 ---
+2026-03-28 13:45:57,700 [INFO]   Best params : {'n_estimators': 400, 'min_samples_leaf': 1, 'max_features': 'sqrt', 'class_weight': 'balanced'}
+2026-03-28 13:45:57,702 [INFO]   Best CV F1  : 69.01%  (1025s)
+2026-03-28 13:45:59,079 [INFO]   [RF] Acc=68.49%  Prec=68.16%  Rec=68.49%  F1=68.21%
+2026-03-28 13:46:01,764 [INFO]   Saved -> results/RF_fast_model.pkl
+2026-03-28 13:46:02,142 [INFO] 
+--- SVM | n_iter=12 cv=3 ---
+2026-03-28 13:48:13,238 [INFO]   Best params : {'max_iter': 3000, 'class_weight': None, 'C': 0.5}
+2026-03-28 13:48:13,286 [INFO]   Best CV F1  : 82.04%  (131s)
+2026-03-28 13:48:13,414 [INFO]   [SVM] Acc=81.96%  Prec=81.95%  Rec=81.96%  F1=81.89%
+2026-03-28 13:48:13,856 [INFO]   Saved -> results/SVM_fast_model.pkl
+2026-03-28 13:48:13,859 [INFO] 
+--- KNN | n_iter=12 cv=3 ---
+2026-03-28 13:52:43,802 [INFO]   Best params : {'weights': 'distance', 'n_neighbors': 7, 'metric': 'cosine'}
+2026-03-28 13:52:43,843 [INFO]   Best CV F1  : 64.23%  (270s)
+2026-03-28 13:53:07,000 [INFO]   [KNN] Acc=66.44%  Prec=64.32%  Rec=66.44%  F1=64.59%
+2026-03-28 13:53:07,475 [INFO]   Saved -> results/KNN_fast_model.pkl
+2026-03-28 13:53:07,478 [INFO] 
+--- NB | n_iter=12 cv=3 ---
+2026-03-28 13:53:10,565 [INFO]   Best params : {'norm': False, 'alpha': 0.5}
+2026-03-28 13:53:10,567 [INFO]   Best CV F1  : 74.79%  (3s)
+2026-03-28 13:53:10,677 [INFO]   [NB] Acc=76.75%  Prec=75.06%  Rec=76.75%  F1=74.88%
+2026-03-28 13:53:10,793 [INFO]   Saved -> results/NB_fast_model.pkl
+2026-03-28 14:03:34,955 [INFO] ============================================================
+2026-03-28 14:03:34,958 [INFO] STEP 2 (FAST + IMPROVED)
+2026-03-28 14:03:34,961 [INFO] ============================================================
+2026-03-28 14:03:35,434 [INFO] Train: 37,870  Test: 9,468
+2026-03-28 14:03:35,436 [INFO] Loading GloVe 300d from: glove.6B.300d.txt
+2026-03-28 14:03:55,780 [INFO]   ... 100,000 vectors loaded
+2026-03-28 14:04:23,770 [INFO]   ... 200,000 vectors loaded
+2026-03-28 14:04:56,864 [INFO]   ... 300,000 vectors loaded
+2026-03-28 14:05:22,988 [INFO]   ... 400,000 vectors loaded
+2026-03-28 14:05:22,992 [INFO]   Total: 400,000 vectors
+2026-03-28 14:05:22,993 [INFO] Building TF-IDF weighted GloVe (dense) features ...
+2026-03-28 14:06:32,005 [INFO]   Dense GloVe -> train=(37870, 300)  test=(9468, 300)
+2026-03-28 14:06:32,541 [INFO] Building TF-IDF sparse features ...
+2026-03-28 14:06:54,670 [INFO]   TF-IDF sparse -> train=(37870, 82399)  test=(9468, 82399)
+2026-03-28 14:06:55,878 [INFO] 
+--- RF | n_iter=12 cv=3 ---
+2026-03-28 14:07:52,198 [INFO] ============================================================
+2026-03-28 14:07:52,201 [INFO] STEP 2 (FAST + IMPROVED)
+2026-03-28 14:07:52,202 [INFO] ============================================================
+2026-03-28 14:07:52,540 [INFO] Train: 37,870  Test: 9,468
+2026-03-28 14:07:52,542 [INFO] Loading GloVe 300d from: glove.6B.300d.txt
+2026-03-28 14:08:14,157 [INFO]   ... 100,000 vectors loaded
+2026-03-28 14:08:32,700 [INFO]   ... 200,000 vectors loaded
+2026-03-28 14:08:51,184 [INFO]   ... 300,000 vectors loaded
+2026-03-28 14:09:09,500 [INFO]   ... 400,000 vectors loaded
+2026-03-28 14:09:09,503 [INFO]   Total: 400,000 vectors
+2026-03-28 14:09:09,505 [INFO] Building TF-IDF weighted GloVe (dense) features ...
+2026-03-28 14:09:59,318 [INFO]   Dense GloVe -> train=(37870, 300)  test=(9468, 300)
+2026-03-28 14:09:59,832 [INFO] Building TF-IDF sparse features ...
+2026-03-28 14:10:13,458 [INFO]   TF-IDF sparse -> train=(37870, 82399)  test=(9468, 82399)
+2026-03-28 14:10:14,774 [INFO] 
+--- RF | n_iter=12 cv=3 ---
+2026-03-28 14:25:03,515 [INFO]   Best params : {'n_estimators': 400, 'min_samples_leaf': 1, 'max_features': 'sqrt', 'class_weight': 'balanced'}
+2026-03-28 14:25:03,517 [INFO]   Best CV F1  : 69.01%  (889s)
+2026-03-28 14:25:04,355 [INFO]   [RF] Acc=68.49%  Prec=68.16%  Rec=68.49%  F1=68.21%
+2026-03-28 14:25:06,997 [INFO]   Saved -> results/RF_fast_model.pkl
+2026-03-28 14:25:07,207 [INFO] 
+--- SVM | n_iter=12 cv=3 ---
+2026-03-28 14:26:02,778 [INFO]   Best params : {'max_iter': 3000, 'class_weight': None, 'C': 0.5}
+2026-03-28 14:26:02,779 [INFO]   Best CV F1  : 82.04%  (56s)
+2026-03-28 14:26:02,823 [INFO]   [SVM] Acc=81.96%  Prec=81.95%  Rec=81.96%  F1=81.89%
+2026-03-28 14:26:02,882 [INFO]   Saved -> results/SVM_fast_model.pkl
+2026-03-28 14:26:02,886 [INFO] 
+--- KNN | n_iter=12 cv=3 ---
+2026-03-28 14:28:23,738 [INFO]   Best params : {'weights': 'distance', 'n_neighbors': 7, 'metric': 'cosine'}
+2026-03-28 14:28:23,742 [INFO]   Best CV F1  : 64.23%  (141s)
+2026-03-28 14:28:35,014 [INFO]   [KNN] Acc=66.44%  Prec=64.32%  Rec=66.44%  F1=64.59%
+2026-03-28 14:28:35,154 [INFO]   Saved -> results/KNN_fast_model.pkl
+2026-03-28 14:28:35,166 [INFO] 
+--- NB | n_iter=12 cv=3 ---
+2026-03-28 14:28:36,750 [INFO]   Best params : {'norm': False, 'alpha': 0.5}
+2026-03-28 14:28:36,752 [INFO]   Best CV F1  : 74.79%  (2s)
+2026-03-28 14:28:36,795 [INFO]   [NB] Acc=76.75%  Prec=75.06%  Rec=76.75%  F1=74.88%
+2026-03-28 14:28:36,840 [INFO]   Saved -> results/NB_fast_model.pkl
+2026-03-28 14:28:36,843 [INFO] 
+--- LR | n_iter=12 cv=3 ---
+2026-03-28 14:33:35,626 [INFO]   Best params : {'solver': 'lbfgs', 'class_weight': None, 'C': 2.0}
+2026-03-28 14:33:35,630 [INFO]   Best CV F1  : 82.12%  (299s)
+2026-03-28 14:33:35,705 [INFO]   [LR] Acc=82.16%  Prec=82.47%  Rec=82.16%  F1=82.22%
+2026-03-28 14:33:35,789 [INFO]   Saved -> results/LR_fast_model.pkl
+2026-03-28 14:33:35,810 [INFO] 
+============================================================
+2026-03-28 14:33:35,812 [INFO] FINAL RESULTS
+2026-03-28 14:33:35,894 [INFO] 
+Classifier  Accuracy  Precision  Recall  F1 score  CV F1
+        RF     68.49      68.16   68.49     68.21  69.01
+       SVM     81.96      81.95   81.96     81.89  82.04
+       KNN     66.44      64.32   66.44     64.59  64.23
+        NB     76.75      75.06   76.75     74.88  74.79
+        LR     82.16      82.47   82.16     82.22  82.12
+2026-03-28 14:33:35,896 [INFO] ============================================================
+2026-03-28 14:33:35,899 [INFO] 
+Vs paper (Table 3):
+2026-03-28 14:33:35,912 [INFO]   RF    Ours=68.49%  Paper=94%  Gap=-25.51%
+2026-03-28 14:33:35,914 [INFO]   SVM   Ours=81.96%  Paper=82%  Gap=-0.04%
+2026-03-28 14:33:35,915 [INFO]   KNN   Ours=66.44%  Paper=67%  Gap=-0.56%
+2026-03-28 14:33:35,917 [INFO]   NB    Ours=76.75%  Paper=85%  Gap=-8.25%
+2026-03-28 14:33:35,921 [INFO]   LR    Ours=82.16%  Paper=N/A%  Gap=N/A
+2026-03-28 14:33:35,976 [INFO] Saved -> results\improved_results_fast.csv
+2026-03-28 14:33:35,980 [INFO] Done.

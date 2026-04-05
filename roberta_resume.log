@@ -1,0 +1,197 @@
+2026-03-29 17:23:10,008 [INFO] ============================================================
+2026-03-29 17:23:10,009 [INFO] ROBERTA RESUME
+2026-03-29 17:23:10,011 [INFO] Device : cuda
+2026-03-29 17:23:10,013 [INFO] Free VRAM: 5.4 GB
+2026-03-29 17:23:10,014 [INFO] ============================================================
+2026-03-29 17:23:10,151 [INFO] Loading GloVe 100d ...
+2026-03-29 17:23:20,728 [INFO]   Loaded 400,000 vectors
+2026-03-29 17:23:24,371 [INFO] Building model ...
+2026-03-29 17:23:25,830 [INFO] Loading checkpoint from checkpoints/roberta_best.pt ...
+2026-03-29 17:23:27,323 [INFO]   Checkpoint loaded! Previous best val_acc=86.19%
+2026-03-29 17:23:27,324 [INFO] Verifying checkpoint with val evaluation ...
+2026-03-29 17:23:59,424 [INFO]   Verified val_acc=86.19%  val_f1=86.21%
+2026-03-29 17:23:59,427 [INFO] 
+Resuming training for up to 8 more epochs ...
+2026-03-29 17:23:59,428 [INFO] ------------------------------------------------------------
+2026-03-29 17:25:09,827 [INFO]   Epoch 1/8 step 100/2131 | loss=0.3074 | ETA 23.8min
+2026-03-29 17:26:12,915 [INFO]   Epoch 1/8 step 200/2131 | loss=0.3082 | ETA 21.5min
+2026-03-29 17:26:31,113 [INFO]   Epoch 1/8 step 300/2131 | loss=0.3120 | ETA 15.4min
+2026-03-29 17:26:43,091 [INFO]   Epoch 1/8 step 400/2131 | loss=0.3188 | ETA 11.8min
+2026-03-29 17:26:55,181 [INFO]   Epoch 1/8 step 500/2131 | loss=0.3263 | ETA 9.6min
+2026-03-29 17:27:07,364 [INFO]   Epoch 1/8 step 600/2131 | loss=0.3239 | ETA 8.0min
+2026-03-29 17:27:19,734 [INFO]   Epoch 1/8 step 700/2131 | loss=0.3253 | ETA 6.8min
+2026-03-29 17:27:32,096 [INFO]   Epoch 1/8 step 800/2131 | loss=0.3242 | ETA 5.9min
+2026-03-29 17:27:44,635 [INFO]   Epoch 1/8 step 900/2131 | loss=0.3216 | ETA 5.1min
+2026-03-29 17:27:57,193 [INFO]   Epoch 1/8 step 1000/2131 | loss=0.3197 | ETA 4.5min
+2026-03-29 17:28:09,773 [INFO]   Epoch 1/8 step 1100/2131 | loss=0.3212 | ETA 3.9min
+2026-03-29 17:28:22,502 [INFO]   Epoch 1/8 step 1200/2131 | loss=0.3216 | ETA 3.4min
+2026-03-29 17:28:35,338 [INFO]   Epoch 1/8 step 1300/2131 | loss=0.3214 | ETA 2.9min
+2026-03-29 17:28:48,109 [INFO]   Epoch 1/8 step 1400/2131 | loss=0.3227 | ETA 2.5min
+2026-03-29 17:29:01,100 [INFO]   Epoch 1/8 step 1500/2131 | loss=0.3227 | ETA 2.1min
+2026-03-29 17:29:13,872 [INFO]   Epoch 1/8 step 1600/2131 | loss=0.3221 | ETA 1.7min
+2026-03-29 17:29:26,765 [INFO]   Epoch 1/8 step 1700/2131 | loss=0.3232 | ETA 1.4min
+2026-03-29 17:29:40,030 [INFO]   Epoch 1/8 step 1800/2131 | loss=0.3229 | ETA 1.0min
+2026-03-29 17:29:52,917 [INFO]   Epoch 1/8 step 1900/2131 | loss=0.3218 | ETA 0.7min
+2026-03-29 17:30:05,826 [INFO]   Epoch 1/8 step 2000/2131 | loss=0.3200 | ETA 0.4min
+2026-03-29 17:30:19,097 [INFO]   Epoch 1/8 step 2100/2131 | loss=0.3203 | ETA 0.1min
+2026-03-29 17:30:31,116 [INFO] 
+  Epoch 01/8 | train_acc=86.85% | val_acc=86.69% val_f1=86.55% | time=6.5min
+2026-03-29 17:30:32,143 [INFO]   *** New best val_acc=86.69% -> saved ***
+2026-03-29 17:30:45,180 [INFO]   Epoch 2/8 step 100/2131 | loss=0.2929 | ETA 4.4min
+2026-03-29 17:30:58,381 [INFO]   Epoch 2/8 step 200/2131 | loss=0.2982 | ETA 4.2min
+2026-03-29 17:31:11,516 [INFO]   Epoch 2/8 step 300/2131 | loss=0.2960 | ETA 4.0min
+2026-03-29 17:31:24,886 [INFO]   Epoch 2/8 step 400/2131 | loss=0.2823 | ETA 3.8min
+2026-03-29 17:31:38,000 [INFO]   Epoch 2/8 step 500/2131 | loss=0.2771 | ETA 3.6min
+2026-03-29 17:31:51,311 [INFO]   Epoch 2/8 step 600/2131 | loss=0.2758 | ETA 3.4min
+2026-03-29 17:32:04,488 [INFO]   Epoch 2/8 step 700/2131 | loss=0.2766 | ETA 3.1min
+2026-03-29 17:32:17,888 [INFO]   Epoch 2/8 step 800/2131 | loss=0.2748 | ETA 2.9min
+2026-03-29 17:32:31,017 [INFO]   Epoch 2/8 step 900/2131 | loss=0.2799 | ETA 2.7min
+2026-03-29 17:32:44,320 [INFO]   Epoch 2/8 step 1000/2131 | loss=0.2818 | ETA 2.5min
+2026-03-29 17:32:57,910 [INFO]   Epoch 2/8 step 1100/2131 | loss=0.2811 | ETA 2.3min
+2026-03-29 17:33:11,539 [INFO]   Epoch 2/8 step 1200/2131 | loss=0.2801 | ETA 2.1min
+2026-03-29 17:33:24,919 [INFO]   Epoch 2/8 step 1300/2131 | loss=0.2824 | ETA 1.8min
+2026-03-29 17:33:38,360 [INFO]   Epoch 2/8 step 1400/2131 | loss=0.2847 | ETA 1.6min
+2026-03-29 17:33:52,580 [INFO]   Epoch 2/8 step 1500/2131 | loss=0.2848 | ETA 1.4min
+2026-03-29 17:34:05,991 [INFO]   Epoch 2/8 step 1600/2131 | loss=0.2848 | ETA 1.2min
+2026-03-29 17:34:19,556 [INFO]   Epoch 2/8 step 1700/2131 | loss=0.2853 | ETA 1.0min
+2026-03-29 17:34:33,042 [INFO]   Epoch 2/8 step 1800/2131 | loss=0.2842 | ETA 0.7min
+2026-03-29 17:34:46,573 [INFO]   Epoch 2/8 step 1900/2131 | loss=0.2820 | ETA 0.5min
+2026-03-29 17:34:59,849 [INFO]   Epoch 2/8 step 2000/2131 | loss=0.2827 | ETA 0.3min
+2026-03-29 17:35:13,011 [INFO]   Epoch 2/8 step 2100/2131 | loss=0.2825 | ETA 0.1min
+2026-03-29 17:35:25,147 [INFO] 
+  Epoch 02/8 | train_acc=88.34% | val_acc=86.35% val_f1=86.20% | time=4.9min
+2026-03-29 17:35:25,148 [INFO]   No improvement. Patience 1/4
+2026-03-29 17:35:38,611 [INFO]   Epoch 3/8 step 100/2131 | loss=0.2457 | ETA 4.6min
+2026-03-29 17:35:51,982 [INFO]   Epoch 3/8 step 200/2131 | loss=0.2403 | ETA 4.3min
+2026-03-29 17:36:05,679 [INFO]   Epoch 3/8 step 300/2131 | loss=0.2420 | ETA 4.1min
+2026-03-29 17:36:18,997 [INFO]   Epoch 3/8 step 400/2131 | loss=0.2457 | ETA 3.9min
+2026-03-29 17:36:32,390 [INFO]   Epoch 3/8 step 500/2131 | loss=0.2460 | ETA 3.7min
+2026-03-29 17:36:45,746 [INFO]   Epoch 3/8 step 600/2131 | loss=0.2548 | ETA 3.4min
+2026-03-29 17:36:59,323 [INFO]   Epoch 3/8 step 700/2131 | loss=0.2584 | ETA 3.2min
+2026-03-29 17:37:12,709 [INFO]   Epoch 3/8 step 800/2131 | loss=0.2556 | ETA 3.0min
+2026-03-29 17:37:26,118 [INFO]   Epoch 3/8 step 900/2131 | loss=0.2557 | ETA 2.8min
+2026-03-29 17:37:39,539 [INFO]   Epoch 3/8 step 1000/2131 | loss=0.2557 | ETA 2.5min
+2026-03-29 17:37:53,086 [INFO]   Epoch 3/8 step 1100/2131 | loss=0.2566 | ETA 2.3min
+2026-03-29 17:38:06,456 [INFO]   Epoch 3/8 step 1200/2131 | loss=0.2550 | ETA 2.1min
+2026-03-29 17:38:20,010 [INFO]   Epoch 3/8 step 1300/2131 | loss=0.2543 | ETA 1.9min
+2026-03-29 17:38:33,645 [INFO]   Epoch 3/8 step 1400/2131 | loss=0.2544 | ETA 1.6min
+2026-03-29 17:38:47,158 [INFO]   Epoch 3/8 step 1500/2131 | loss=0.2552 | ETA 1.4min
+2026-03-29 17:39:00,613 [INFO]   Epoch 3/8 step 1600/2131 | loss=0.2543 | ETA 1.2min
+2026-03-29 17:39:14,170 [INFO]   Epoch 3/8 step 1700/2131 | loss=0.2542 | ETA 1.0min
+2026-03-29 17:39:27,580 [INFO]   Epoch 3/8 step 1800/2131 | loss=0.2526 | ETA 0.7min
+2026-03-29 17:39:40,942 [INFO]   Epoch 3/8 step 1900/2131 | loss=0.2542 | ETA 0.5min
+2026-03-29 17:39:54,364 [INFO]   Epoch 3/8 step 2000/2131 | loss=0.2540 | ETA 0.3min
+2026-03-29 17:40:07,610 [INFO]   Epoch 3/8 step 2100/2131 | loss=0.2548 | ETA 0.1min
+2026-03-29 17:40:19,880 [INFO] 
+  Epoch 03/8 | train_acc=89.70% | val_acc=86.82% val_f1=86.75% | time=4.9min
+2026-03-29 17:40:20,921 [INFO]   *** New best val_acc=86.82% -> saved ***
+2026-03-29 17:40:34,338 [INFO]   Epoch 4/8 step 100/2131 | loss=0.2091 | ETA 4.5min
+2026-03-29 17:40:47,692 [INFO]   Epoch 4/8 step 200/2131 | loss=0.2123 | ETA 4.3min
+2026-03-29 17:41:01,165 [INFO]   Epoch 4/8 step 300/2131 | loss=0.2077 | ETA 4.1min
+2026-03-29 17:41:14,487 [INFO]   Epoch 4/8 step 400/2131 | loss=0.2073 | ETA 3.9min
+2026-03-29 17:41:28,243 [INFO]   Epoch 4/8 step 500/2131 | loss=0.2111 | ETA 3.7min
+2026-03-29 17:41:41,818 [INFO]   Epoch 4/8 step 600/2131 | loss=0.2108 | ETA 3.4min
+2026-03-29 17:41:55,193 [INFO]   Epoch 4/8 step 700/2131 | loss=0.2154 | ETA 3.2min
+2026-03-29 17:42:08,689 [INFO]   Epoch 4/8 step 800/2131 | loss=0.2163 | ETA 3.0min
+2026-03-29 17:42:22,218 [INFO]   Epoch 4/8 step 900/2131 | loss=0.2238 | ETA 2.8min
+2026-03-29 17:42:35,453 [INFO]   Epoch 4/8 step 1000/2131 | loss=0.2235 | ETA 2.5min
+2026-03-29 17:42:48,905 [INFO]   Epoch 4/8 step 1100/2131 | loss=0.2249 | ETA 2.3min
+2026-03-29 17:43:02,399 [INFO]   Epoch 4/8 step 1200/2131 | loss=0.2257 | ETA 2.1min
+2026-03-29 17:43:15,789 [INFO]   Epoch 4/8 step 1300/2131 | loss=0.2268 | ETA 1.9min
+2026-03-29 17:43:29,168 [INFO]   Epoch 4/8 step 1400/2131 | loss=0.2257 | ETA 1.6min
+2026-03-29 17:43:42,698 [INFO]   Epoch 4/8 step 1500/2131 | loss=0.2271 | ETA 1.4min
+2026-03-29 17:43:56,094 [INFO]   Epoch 4/8 step 1600/2131 | loss=0.2258 | ETA 1.2min
+2026-03-29 17:44:09,503 [INFO]   Epoch 4/8 step 1700/2131 | loss=0.2266 | ETA 1.0min
+2026-03-29 17:44:22,862 [INFO]   Epoch 4/8 step 1800/2131 | loss=0.2273 | ETA 0.7min
+2026-03-29 17:44:36,151 [INFO]   Epoch 4/8 step 1900/2131 | loss=0.2274 | ETA 0.5min
+2026-03-29 17:44:49,666 [INFO]   Epoch 4/8 step 2000/2131 | loss=0.2278 | ETA 0.3min
+2026-03-29 17:45:03,050 [INFO]   Epoch 4/8 step 2100/2131 | loss=0.2281 | ETA 0.1min
+2026-03-29 17:45:15,346 [INFO] 
+  Epoch 04/8 | train_acc=90.90% | val_acc=86.56% val_f1=86.45% | time=4.9min
+2026-03-29 17:45:15,348 [INFO]   No improvement. Patience 1/4
+2026-03-29 17:45:28,755 [INFO]   Epoch 5/8 step 100/2131 | loss=0.2074 | ETA 4.5min
+2026-03-29 17:45:42,318 [INFO]   Epoch 5/8 step 200/2131 | loss=0.2046 | ETA 4.3min
+2026-03-29 17:45:55,794 [INFO]   Epoch 5/8 step 300/2131 | loss=0.1994 | ETA 4.1min
+2026-03-29 17:46:09,400 [INFO]   Epoch 5/8 step 400/2131 | loss=0.1994 | ETA 3.9min
+2026-03-29 17:46:22,905 [INFO]   Epoch 5/8 step 500/2131 | loss=0.2072 | ETA 3.7min
+2026-03-29 17:46:36,285 [INFO]   Epoch 5/8 step 600/2131 | loss=0.2016 | ETA 3.4min
+2026-03-29 17:46:49,901 [INFO]   Epoch 5/8 step 700/2131 | loss=0.2000 | ETA 3.2min
+2026-03-29 17:47:03,381 [INFO]   Epoch 5/8 step 800/2131 | loss=0.2011 | ETA 3.0min
+2026-03-29 17:47:16,850 [INFO]   Epoch 5/8 step 900/2131 | loss=0.2009 | ETA 2.8min
+2026-03-29 17:47:30,582 [INFO]   Epoch 5/8 step 1000/2131 | loss=0.2027 | ETA 2.5min
+2026-03-29 17:47:44,346 [INFO]   Epoch 5/8 step 1100/2131 | loss=0.2048 | ETA 2.3min
+2026-03-29 17:47:57,906 [INFO]   Epoch 5/8 step 1200/2131 | loss=0.2051 | ETA 2.1min
+2026-03-29 17:48:11,328 [INFO]   Epoch 5/8 step 1300/2131 | loss=0.2050 | ETA 1.9min
+2026-03-29 17:48:24,709 [INFO]   Epoch 5/8 step 1400/2131 | loss=0.2049 | ETA 1.6min
+2026-03-29 17:48:38,328 [INFO]   Epoch 5/8 step 1500/2131 | loss=0.2048 | ETA 1.4min
+2026-03-29 17:48:51,984 [INFO]   Epoch 5/8 step 1600/2131 | loss=0.2043 | ETA 1.2min
+2026-03-29 17:49:05,383 [INFO]   Epoch 5/8 step 1700/2131 | loss=0.2043 | ETA 1.0min
+2026-03-29 17:49:18,727 [INFO]   Epoch 5/8 step 1800/2131 | loss=0.2040 | ETA 0.7min
+2026-03-29 17:49:32,473 [INFO]   Epoch 5/8 step 1900/2131 | loss=0.2034 | ETA 0.5min
+2026-03-29 17:49:46,075 [INFO]   Epoch 5/8 step 2000/2131 | loss=0.2037 | ETA 0.3min
+2026-03-29 17:49:59,621 [INFO]   Epoch 5/8 step 2100/2131 | loss=0.2057 | ETA 0.1min
+2026-03-29 17:50:12,338 [INFO] 
+  Epoch 05/8 | train_acc=91.69% | val_acc=85.98% val_f1=86.01% | time=4.9min
+2026-03-29 17:50:12,339 [INFO]   No improvement. Patience 2/4
+2026-03-29 17:50:25,912 [INFO]   Epoch 6/8 step 100/2131 | loss=0.1680 | ETA 4.6min
+2026-03-29 17:50:39,297 [INFO]   Epoch 6/8 step 200/2131 | loss=0.1793 | ETA 4.3min
+2026-03-29 17:50:52,867 [INFO]   Epoch 6/8 step 300/2131 | loss=0.1804 | ETA 4.1min
+2026-03-29 17:51:06,279 [INFO]   Epoch 6/8 step 400/2131 | loss=0.1757 | ETA 3.9min
+2026-03-29 17:51:19,978 [INFO]   Epoch 6/8 step 500/2131 | loss=0.1790 | ETA 3.7min
+2026-03-29 17:51:33,970 [INFO]   Epoch 6/8 step 600/2131 | loss=0.1795 | ETA 3.5min
+2026-03-29 17:51:47,643 [INFO]   Epoch 6/8 step 700/2131 | loss=0.1783 | ETA 3.2min
+2026-03-29 17:52:02,336 [INFO]   Epoch 6/8 step 800/2131 | loss=0.1847 | ETA 3.0min
+2026-03-29 17:52:19,753 [INFO]   Epoch 6/8 step 900/2131 | loss=0.1852 | ETA 2.9min
+2026-03-29 17:52:33,380 [INFO]   Epoch 6/8 step 1000/2131 | loss=0.1832 | ETA 2.7min
+2026-03-29 17:52:47,062 [INFO]   Epoch 6/8 step 1100/2131 | loss=0.1847 | ETA 2.4min
+2026-03-29 17:53:02,046 [INFO]   Epoch 6/8 step 1200/2131 | loss=0.1862 | ETA 2.2min
+2026-03-29 17:53:15,534 [INFO]   Epoch 6/8 step 1300/2131 | loss=0.1865 | ETA 2.0min
+2026-03-29 17:53:29,628 [INFO]   Epoch 6/8 step 1400/2131 | loss=0.1867 | ETA 1.7min
+2026-03-29 17:53:43,504 [INFO]   Epoch 6/8 step 1500/2131 | loss=0.1877 | ETA 1.5min
+2026-03-29 17:53:56,979 [INFO]   Epoch 6/8 step 1600/2131 | loss=0.1887 | ETA 1.2min
+2026-03-29 17:54:10,573 [INFO]   Epoch 6/8 step 1700/2131 | loss=0.1890 | ETA 1.0min
+2026-03-29 17:54:24,047 [INFO]   Epoch 6/8 step 1800/2131 | loss=0.1886 | ETA 0.8min
+2026-03-29 17:54:37,560 [INFO]   Epoch 6/8 step 1900/2131 | loss=0.1877 | ETA 0.5min
+2026-03-29 17:54:51,068 [INFO]   Epoch 6/8 step 2000/2131 | loss=0.1865 | ETA 0.3min
+2026-03-29 17:55:04,989 [INFO]   Epoch 6/8 step 2100/2131 | loss=0.1856 | ETA 0.1min
+2026-03-29 17:55:17,426 [INFO] 
+  Epoch 06/8 | train_acc=92.51% | val_acc=85.90% val_f1=85.71% | time=5.1min
+2026-03-29 17:55:17,428 [INFO]   No improvement. Patience 3/4
+2026-03-29 17:55:30,799 [INFO]   Epoch 7/8 step 100/2131 | loss=0.1658 | ETA 4.5min
+2026-03-29 17:55:44,501 [INFO]   Epoch 7/8 step 200/2131 | loss=0.1686 | ETA 4.4min
+2026-03-29 17:55:58,455 [INFO]   Epoch 7/8 step 300/2131 | loss=0.1658 | ETA 4.2min
+2026-03-29 17:56:11,913 [INFO]   Epoch 7/8 step 400/2131 | loss=0.1623 | ETA 3.9min
+2026-03-29 17:56:25,842 [INFO]   Epoch 7/8 step 500/2131 | loss=0.1638 | ETA 3.7min
+2026-03-29 17:56:39,360 [INFO]   Epoch 7/8 step 600/2131 | loss=0.1630 | ETA 3.5min
+2026-03-29 17:56:52,826 [INFO]   Epoch 7/8 step 700/2131 | loss=0.1633 | ETA 3.3min
+2026-03-29 17:57:06,710 [INFO]   Epoch 7/8 step 800/2131 | loss=0.1663 | ETA 3.0min
+2026-03-29 17:57:20,789 [INFO]   Epoch 7/8 step 900/2131 | loss=0.1648 | ETA 2.8min
+2026-03-29 17:57:34,080 [INFO]   Epoch 7/8 step 1000/2131 | loss=0.1669 | ETA 2.6min
+2026-03-29 17:57:47,301 [INFO]   Epoch 7/8 step 1100/2131 | loss=0.1692 | ETA 2.3min
+2026-03-29 17:58:00,566 [INFO]   Epoch 7/8 step 1200/2131 | loss=0.1695 | ETA 2.1min
+2026-03-29 17:58:13,753 [INFO]   Epoch 7/8 step 1300/2131 | loss=0.1709 | ETA 1.9min
+2026-03-29 17:58:26,850 [INFO]   Epoch 7/8 step 1400/2131 | loss=0.1702 | ETA 1.6min
+2026-03-29 17:58:39,903 [INFO]   Epoch 7/8 step 1500/2131 | loss=0.1686 | ETA 1.4min
+2026-03-29 17:58:53,078 [INFO]   Epoch 7/8 step 1600/2131 | loss=0.1696 | ETA 1.2min
+2026-03-29 17:59:06,598 [INFO]   Epoch 7/8 step 1700/2131 | loss=0.1715 | ETA 1.0min
+2026-03-29 17:59:19,745 [INFO]   Epoch 7/8 step 1800/2131 | loss=0.1724 | ETA 0.7min
+2026-03-29 17:59:33,141 [INFO]   Epoch 7/8 step 1900/2131 | loss=0.1724 | ETA 0.5min
+2026-03-29 17:59:46,931 [INFO]   Epoch 7/8 step 2000/2131 | loss=0.1733 | ETA 0.3min
+2026-03-29 18:00:00,435 [INFO]   Epoch 7/8 step 2100/2131 | loss=0.1727 | ETA 0.1min
+2026-03-29 18:00:12,258 [INFO] 
+  Epoch 07/8 | train_acc=93.05% | val_acc=85.56% val_f1=85.52% | time=4.9min
+2026-03-29 18:00:12,260 [INFO]   No improvement. Patience 4/4
+2026-03-29 18:00:12,261 [INFO]   Early stopping.
+2026-03-29 18:00:12,262 [INFO] 
+Loading best checkpoint (val_acc=86.82%) ...
+2026-03-29 18:00:12,653 [INFO] Final test evaluation ...
+2026-03-29 18:00:33,606 [INFO] 
+============================================================
+2026-03-29 18:00:33,610 [INFO] FINAL TEST RESULTS -- RoBERTaNET (resumed)
+2026-03-29 18:00:33,611 [INFO]   Accuracy  : 85.11%  (paper: 95%)
+2026-03-29 18:00:33,613 [INFO]   Precision : 85.46%  (paper: 95%)
+2026-03-29 18:00:33,614 [INFO]   Recall    : 85.11%  (paper: 97%)
+2026-03-29 18:00:33,615 [INFO]   F1 Score  : 85.02%  (paper: 96%)
+2026-03-29 18:00:33,617 [INFO]   Gap vs paper: -9.89%
+2026-03-29 18:00:33,619 [INFO] ============================================================
+2026-03-29 18:00:33,659 [INFO] Done.

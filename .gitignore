@@ -1,0 +1,68 @@
+# Large data files — download separately
+cyberbullying_tweets.csv
+glove.6B.100d.txt
+glove.6B.200d.txt
+glove.6B.300d.txt
+glove.6B.50d.txt
+*.vec
+
+# Model checkpoints — too large for GitHub (100MB limit)
+checkpoints/
+*.pt
+*.keras
+*.h5
+
+# Cached feature matrices
+*.npy
+
+# Saved sklearn models
+*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+# Large data files — download separately
+cyberbullying_tweets.csv
+glove.6B.100d.txt
+glove.6B.200d.txt
+glove.6B.300d.txt
+glove.6B.50d.txt
+*.vec
+
+# Model checkpoints — too large for GitHub (100MB limit)
+checkpoints/
+*.pt
+*.keras
+*.h5
+
+# Cached feature matrices
+*.npy
+
+# Saved sklearn models
+*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.jupyter/
+
+# Virtual environments
+venv/
+env/
+.env/
