@@ -1,9 +1,8 @@
-# RoBERTaNET — Reproducibility Study
+# RoBERTaNET Reproducibility Study
 ### Reproducing: *Enhanced RoBERTa Transformer Based Model for Cyberbullying Detection With GloVe Features* (Jamjoom et al., IEEE Access 2024)
 
-**Course:** DS/AI — FAST NUCES  
-**Instructor:** Dr. Qurat ul Ain  
-**Due Date:** April 5, 2026
+A from-scratch reproduction of the RoBERTaNET paper, done for a DS/AI course at FAST-NUCES. Classical baselines (SVM, KNN) landed within about 1% of the paper. RoBERTaNET itself reached 85.7% against the paper's reported 95%, and the write-up below covers why that gap is probably there.
+
 
 ---
 
@@ -38,55 +37,28 @@ We reproduced the complete experimental pipeline including:
 
 ```
 RoBERTaNET-Reproducibility/
+├── code.ipynb                  # Preprocessing v1: cleaning, stopword removal, stratified split
+├── alt.ipynb                   # Preprocessing v2 for RoBERTa: no stopword removal
+├── step2._glove_ml.ipynb       # GloVe / TF-IDF features and ML baselines (RF, SVM, KNN, NB, LR)
 │
-├── notebooks/
-│   ├── Step1_Preprocessing.ipynb          # Data cleaning, tokenization, splitting
-│   ├── Step2_ML_Baselines.ipynb           # RF, SVM, KNN, NB, LR with GloVe/TF-IDF
-│   └── Step3_DeepLearning_RoBERTa.ipynb   # BiLSTM, ConvLSTM, RoBERTaNET
+├── cleaned_full_dataset.csv            # Output of v1 preprocessing
+├── cleaned_full_dataset_roberta.csv    # Output of v2 preprocessing
+├── train.csv, test.csv                 # v1 split
+├── train_roberta.csv, test_roberta.csv # v2 split
+├── label_mapping.csv                   # Class label encoding
 │
-├── scripts/
-│   ├── preprocessing.py                   # Standard preprocessing (with stopword removal)
-│   ├── preprocessing_roberta.py           # RoBERTa preprocessing (no stopword removal)
-│   ├── step2_glove_ml.py                  # GloVe + ML baselines (original)
-│   ├── step2_improved_fast.py             # Improved ML baselines with tuning
-│   ├── rf_rerun.py                        # RF rerun on TF-IDF sparse features
-│   ├── step4_bilstm_convlstm.py           # BiLSTM + ConvLSTM training
-│   ├── step5_roberta.py                   # RoBERTaNET (original preprocessing)
-│   ├── step5_roberta_v2.py                # RoBERTaNET (no stopwords preprocessing)
-│   └── roberta_resume.py                  # Resume RoBERTa from checkpoint
+├── step2_glove_ml.log, step2_fast.log, step2_improved.log   # ML baseline runs
+├── step4_dl.log                                             # BiLSTM and ConvLSTM training
+├── step5_roberta.log, step5_roberta_v2.log                  # RoBERTa runs
+├── roberta_resume.log                                       # RoBERTa resumed from checkpoint
 │
-├── results/
-│   ├── glove_ml_results.csv               # ML baseline results
-│   ├── improved_results_fast.csv          # Tuned ML results
-│   ├── step4_dl_results.csv               # BiLSTM + ConvLSTM results
-│   ├── roberta_result.csv                 # RoBERTa v1 results
-│   ├── roberta_v2_result.csv              # RoBERTa v2 results
-│   ├── roberta_resumed_result.csv         # RoBERTa resumed results
-│   ├── BiLSTM_history.csv                 # BiLSTM training curves
-│   ├── ConvLSTM_history.csv               # ConvLSTM training curves
-│   ├── roberta_history.csv                # RoBERTa training curves
-│   └── label_mapping.csv                  # Class label encoding
-│
-├── logs/
-│   ├── step2_glove_ml.log
-│   ├── step2_fast.log
-│   ├── rf_rerun.log
-│   ├── step4_dl.log
-│   ├── step5_roberta.log
-│   ├── step5_roberta_v2.log
-│
-├── checkpoints/                           # Saved model weights (not tracked by git)
-│   ├── BiLSTM_best.keras
-│   ├── ConvLSTM_best.keras
-│   └── roberta_best.pt
-│
-├── report/
-│   └── RoBERTaNET_Reproducibility_Report.docx
-│
-├── .gitignore
+├── RoBERTaNET_Reproducibility_Report_ANN.docx   # Full report
 ├── requirements.txt
-└── README.md
+└── .gitignore
 ```
+
+Model checkpoints (`*.pt`, `*.keras`) are not tracked because of GitHub's file size limit.
+
 
 ---
 
@@ -137,7 +109,7 @@ RoBERTaNET-Reproducibility/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/RoBERTaNET-Reproducibility.git
+git clone https://github.com/aatqa23/RoBERTaNET-Reproducibility.git
 cd RoBERTaNET-Reproducibility
 ```
 
@@ -167,50 +139,19 @@ Place cyberbullying_tweets.csv in project root
 
 ## How to Run
 
-Run scripts in order. Each step saves outputs to `results/` and logs to `logs/`.
+Put `cyberbullying_tweets.csv` and the GloVe files in the project root first (see Setup above), then run the notebooks in Jupyter in this order.
 
-### Step 1 — Preprocessing
-```bash
-# Standard preprocessing (for ML + DL baselines)
-python scripts/preprocessing.py
+1. `code.ipynb` builds the v1 cleaned dataset and writes `train.csv` and `test.csv`.
+2. `alt.ipynb` builds the v2 dataset for RoBERTa (stopwords kept) and writes `train_roberta.csv` and `test_roberta.csv`.
+3. `step2._glove_ml.ipynb` reads `train.csv` and `test.csv`, builds the GloVe and TF-IDF features, and trains the ML baselines.
 
-# RoBERTa-specific preprocessing (no stopword removal)
-python scripts/preprocessing_roberta.py
-```
-**Outputs:** `train.csv`, `test.csv`, `train_roberta.csv`, `test_roberta.csv`, `label_mapping.csv`
+The BiLSTM, ConvLSTM and RoBERTa training code is not in this repository yet. Their training logs are included (`step4_dl.log`, `step5_roberta.log`, `step5_roberta_v2.log`, `roberta_resume.log`), and the numbers in the results tables above come from those runs.
 
-### Step 2 — ML Baselines
-```bash
-# Tuned ML baselines (RF on TF-IDF, SVM/NB/LR on TF-IDF)
-python scripts/step2_improved_fast.py
-
-# RF rerun on TF-IDF sparse (fixing earlier mistake)
-python scripts/rf_rerun.py
-```
-**Outputs:** `results/improved_results_fast.csv`, `results/RF_tfidf_result.csv`
-
-### Step 3 — Deep Learning (BiLSTM + ConvLSTM)
-```bash
-python scripts/step4_bilstm_convlstm.py
-```
-**Outputs:** `results/step4_dl_results.csv`, `checkpoints/BiLSTM_best.keras`, `checkpoints/ConvLSTM_best.keras`
-
-### Step 4 — RoBERTaNET (Proposed Model)
-
-Install PyTorch first (CUDA version):
+For the RoBERTa side, install PyTorch with CUDA first:
 ```bash
 pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
 pip install transformers accelerate sentencepiece
 ```
-
-```bash
-# v1: with stopword removal
-python scripts/step5_roberta.py
-
-# v2: without stopword removal (better for RoBERTa)
-python scripts/step5_roberta_v2.py
-```
-**Outputs:** `results/roberta_result.csv`, `results/roberta_v2_result.csv`, `checkpoints/roberta_best.pt`
 
 ---
 
